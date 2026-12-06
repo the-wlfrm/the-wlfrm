@@ -12,9 +12,14 @@
   <a href="https://app.hackthebox.com/profile/4314349">
     <img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="HackTheBox" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <!-- THM Badge -->
   <a href="https://tryhackme.com/p/wolframgit">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+  </a>
+  &nbsp;&nbsp;
+  <!-- LEETCODE Badge -->
+  <a href="https://leetcode.com/u/WWW1r/" style="margin: 0 10px;">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </div>
