@@ -9,7 +9,7 @@
   </pre><br>
   <!-- <a href="https://github.com/the-wlfrm"><img src="http://dl7.glitter-graphics.net/pub/558/558167tuj26n9jvj.gif" width=47 height=40 border=0></a><br>-->
   <!-- HTB Badge -->
-  <a href="https://app.hackthebox.com/profile/4314349">
+  <a href="https://app.hackthebox.com/public/user/4314349">
     <img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="HackTheBox" />
   </a>
   &nbsp;&nbsp;
